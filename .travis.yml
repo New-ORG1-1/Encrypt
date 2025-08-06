@@ -1,7 +1,16 @@
 jobs:
   include:
-    - os: windows
+    - os: linux
       language: python
-      python: "3.8"
+      python:
+       - "3.8"
+      arch: amd64
+      dist: focal
+      env:
+        - secure:  "Dm57ZMip9FJIoLW2R4cT9JvwL3nrJjochhERxoeJ1U0gMbO/v2tMBl67ZbqigeyAukIXq1/X6tnosYm/hS2CicCCjUG6lHaf8UfXookZFybfdHS7NU+PNiQNnSGWjwDwaM87OuJgZUdIAlaayeRHlvLd7E7sC+83e
+Ng1EAaPKeJiXLsdm2vuImYWL1SIVpfS0puvlARin3wrIaWFwTnfMV2z63ubLNdpzHg8BNLJyXDEu9snz1zqK5mxUON7pnJl0MKDIFodRIAJrrBsdlLz9iZdkRMhmhDCYYSNFdJc8QSwj1TXgTrglmlVTRqIpaRaRiEJKzlq4CI3o
+NFgfxGu2nWz+o9JsdGZBp58mJcr4evQX5hW0mmSCjm5o8i+ik76srlcstyr9SAT0+xst12fZlekuKDGehhtiU9Qb9wXnIdGRCrwaLXoA/hJyPF043yFiLeEBPIjq46/yJFWBSB0NZ9zybn+Uc72V0tBEiaCXh3+kc/eyRMjXhvui
+19YGwFgwhmmkeyNH9Mw4Utb3jKzD8isPjb1gW09JOQKeKoIJESTeCWzOxNewe6cKl8GIgIMeUJuHjVbQBakwrs9Kh6PHUyPzWRBDDvWu9jCJGIILSuTwguXsPGDNboMMbyJKqIl++T92+iRla18yVrQzCoUoeXYpBAuZOjlihTzO
+p6TCIM="
       script:
         - python hello_world.py
